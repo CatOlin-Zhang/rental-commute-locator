@@ -210,4 +210,10 @@ python scripts/offline_map.py render --city 深圳 --scene assets/offline/scene.
 
 ## License
 
-本仓库暂未为自身代码声明开源许可证。仓库内的第三方地图脚本、样式和许可文件保留各自的许可证；详见 `assets/offline/THIRD_PARTY_NOTICES.md` 与 `assets/offline/licenses/`。在添加许可证前，请勿把未授权的使用视为已获许可。
+本项目采用 **个人与开发者许可 1.0（Personal and Developer License 1.0）**：
+
+- 个人使用者和开发者可以按许可使用、复制、修改和分发本作品及其衍生作品；
+- 任何组织、政府、团体或公司（包括盈利与非盈利、政府与非政府）不得未经作者事前书面同意，使用、复制、摘录本作品或将其并入自己的项目；
+- 第三方地图脚本、样式、数据和许可文件继续适用各自的许可证，详见 `assets/offline/THIRD_PARTY_NOTICES.md` 与 `assets/offline/licenses/`。
+
+这不是 OSI 批准的标准开源许可证。完整条款见 [LICENSE](LICENSE)。
