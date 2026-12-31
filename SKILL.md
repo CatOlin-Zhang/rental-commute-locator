@@ -1,14 +1,16 @@
 ---
 name: rental-commute-locator
-description: >-
-  根据公司地址、单程通勤总时长和分段交通方式，反推适合租房的地铁通勤可行区域；
-  先单独展示可行区域地图，再在区域内标记居民聚集区，并标注步行可达的菜市场、超市、购物中心。
-  支持分段限定步行/电动车/公交/地铁、限制换乘、按“两线及以上交汇+周边大型居民区”等判据
-  识别并避开换乘大站上车、调整设施优先级。
+slug: rental-commute-locator
+version: 1.4.0
+displayName: 通勤反推租房区域
+description: "根据公司地址、单程通勤总时长和分段交通方式，反推适合租房的地铁通勤可行区域；先单独展示可行区域地图，再在区域内标记居民聚集区，并标注步行可达的菜市场、超市、购物中心。支持分段限定步行/电动车/公交/地铁、限制换乘、按“两线及以上交汇+周边大型居民区”等判据识别并避开换乘大站上车、调整设施优先级。"
+summary: "从公司地址、通勤预算和分段交通方式反推租房可行区域，再找居民组团、房租和生活设施。"
 whenToUse: >-
   当用户想租房，但还没确定住哪里；或想根据通勤时间筛选片区、小区、地铁站周边时使用。
   也适用于调整通勤预算、某一段能否骑电动车、换乘限制或菜市场/超市/购物中心优先级后重新筛选。
 user-invocable: true
+tags: [housing, rental, commute, metro, rental-search]
+homepage: https://CatOlin-Zhang.github.io/rental-commute-locator/
 metadata:
   version: 1.4.0
   category: housing
