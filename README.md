@@ -6,7 +6,7 @@
 
 一个面向 DeepSeek Harness 的 skill。当前版本 **1.4.0**。
 
-[项目主页](https://CatOlin-Zhang.github.io/rental-commute-locator/) · [完整说明](SKILL.md) · [计算方法](references/method.md) · [数据来源](references/data-sources.md)
+[项目主页](https://CatOlin-Zhang.github.io/rental-commute-locator/) · [真实案例](https://CatOlin-Zhang.github.io/rental-commute-locator/#case-study) · [完整说明](SKILL.md) · [计算方法](references/method.md) · [数据来源](references/data-sources.md)
 
 > 封面使用示意数据，不是某个真实公司的通勤分析。
 
@@ -43,6 +43,24 @@
    在可行区内用住宅用地边界圈出居民组团，标注一房月租参考区间。
 3. **第 3 张图：生活设施**  
    标注菜市场、超市、购物中心的位置和步行时间，用于比较和排序。
+
+## 真实案例：深圳南山 · 30 分钟通勤
+
+以 **深圳南山的“公司地点”** 为终点，单程 30 分钟门到门、0 换乘、两段步行、工作日 08:00 出发。完整分析产出了 22 个可行上车站、5 个居民组团，并逐站核验了 50 个换乘站；实测可行区约 6.64 km²，其中优先区 5.30 km²、仅大站上车备选 1.34 km²。
+
+![深圳南山 30 分钟通勤案例最终图](docs/showcase/stage3-final.png)
+
+| 居民组团 | 整租一房参考 | 优先区 / 大站备选 | 15 分钟内最近设施（分钟） |
+|---|---|---:|---|
+| 白石洲 | ¥2,500–3,000/月 | 100% / 0% | 菜市场 2.4 · 超市 2.5 · 商场 0.7 |
+| 科技园–深大–大冲 | ¥2,600–6,000/月 | 90.0% / 10.0% | 菜市场缺 · 超市 4.5 · 商场 0.1 |
+| 科苑–后海 | ¥3,200–4,800/月 | 77.9% / 22.1% | 菜市场缺 · 超市 5.8 · 商场 4.9 |
+| 南头–大新 | ¥2,200–5,100/月 | 96.6% / 3.4% | 菜市场 11.3 · 超市 2.7 · 商场 0.4 |
+| 世界之窗–侨城 | ¥2,000–4,800/月 | 25.5% / 74.5% | 菜市场 14.7 · 超市 10.3 · 商场 3.5 |
+
+[第 1 步：可行区图](docs/showcase/stage1-feasible-area.png) · [第 2 步：居民组团与房租图](docs/showcase/stage2-residential-rent.png) · [项目主页上的完整案例](https://CatOlin-Zhang.github.io/rental-commute-locator/#case-study)
+
+案例数据日期为 2026-12-29。路线时间使用高德缓存，租金为公开挂牌参考，不构成租房建议。公开仓库只保留“公司地点”和汇总数据，不公开精确街道地址和建筑名；完整口径可在主页案例区查看。
 
 ## 快速开始
 

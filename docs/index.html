@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>rental-commute-locator · 从公司位置反推租房可行区</title>
-  <meta name="description" content="rental-commute-locator 是一个 DeepSeek Harness skill：从公司地址、单程通勤预算和分段交通方式反推租房可行区，再标注居民组团、房租和生活设施。">
+  <meta name="description" content="rental-commute-locator 是一个 DeepSeek Harness skill：从公司地址、单程通勤预算和分段交通方式反推租房可行区，再标注居民组团、房租和生活设施。含深圳南山 30 分钟通勤真实案例展示。">
   <meta name="theme-color" content="#0f5e3f">
   <link rel="canonical" href="https://CatOlin-Zhang.github.io/rental-commute-locator/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="rental-commute-locator">
-  <meta property="og:description" content="从公司位置反推租房可行区：先画可行区，再找居民组团、房租和生活设施。">
+  <meta property="og:description" content="从公司位置反推租房可行区：先画可行区，再找居民组团、房租和生活设施。附带真实案例。">
   <meta property="og:url" content="https://CatOlin-Zhang.github.io/rental-commute-locator/">
   <meta property="og:image" content="https://CatOlin-Zhang.github.io/rental-commute-locator/cover.png">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f5e3f'/%3E%3Cpath d='M32 13c-9 0-16 7-16 16 0 12 16 24 16 24s16-12 16-24c0-9-7-16-16-16zm0 22a6 6 0 1 1 0-12 6 6 0 0 1 0 12z' fill='%23fff'/%3E%3C/svg%3E">
@@ -106,6 +106,19 @@
     .step h3 { margin: 9px 0 8px; font-size: 19px; letter-spacing: -.025em; }
     .step p { margin: 0; color: var(--muted); font-size: 13.5px; }
     .step small { display: block; margin-top: 14px; color: var(--muted); font-size: 12px; }
+    .case-main { margin-top: 18px; }
+    .case-main a, .case-figure a { display: block; }
+    .case-main img, .case-figure img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 14px 40px rgba(19, 37, 28, .08); }
+    .case-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+    .case-figure { margin: 0; }
+    .case-figure figcaption { margin: 8px 2px 0; color: var(--muted); font-size: 12px; }
+    .case-table-wrap { margin-top: 18px; overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: rgba(255, 255, 255, .88); }
+    .case-table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 13px; }
+    .case-table th, .case-table td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .case-table th { background: #f1f8f4; color: #315340; font-size: 12px; letter-spacing: .01em; white-space: nowrap; }
+    .case-table td:first-child { font-weight: 750; color: var(--ink); white-space: nowrap; }
+    .case-table tbody tr:last-child td { border-bottom: 0; }
+    .case-note { margin: 14px 0 0; color: var(--muted); font-size: 12.5px; }
     .quick { display: grid; grid-template-columns: 1.06fr .94fr; gap: 16px; align-items: stretch; }
     .panel { padding: 22px; background: #fff; border: 1px solid var(--line); border-radius: 20px; }
     .panel h3 { margin: 0 0 12px; font-size: 16px; }
@@ -135,6 +148,7 @@
       .hero-grid, .quick { grid-template-columns: 1fr; }
       .hero-art { order: -1; max-width: 760px; }
       .cards, .steps { grid-template-columns: 1fr 1fr; }
+      .case-grid { grid-template-columns: 1fr; }
       .stats { grid-template-columns: 1fr 1fr; }
       .links { grid-template-columns: 1fr 1fr; }
       .nav-links .hide-mobile { display: none; }
@@ -156,6 +170,7 @@
         <span>rental-commute-locator</span>
       </a>
       <div class="nav-links">
+        <a class="hide-mobile" href="#case-study">案例</a>
         <a class="hide-mobile" href="#features">能力</a>
         <a class="hide-mobile" href="#workflow">流程</a>
         <a class="hide-mobile" href="#quickstart">安装</a>
@@ -269,6 +284,90 @@
       </div>
     </section>
 
+    <section class="section" id="case-study">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Case study</p>
+          <h2>深圳南山 · 30 分钟通勤的真实案例。</h2>
+          <p>以深圳南山的“公司地点”为终点，单程 30 分钟门到门、0 换乘、两段步行、工作日 08:00 出发。公开地图把公司点统一标注为“公司地点”，不显示详细地址或建筑名。</p>
+        </div>
+        <div class="stats" aria-label="案例关键结果">
+          <div class="stat"><strong>6.64 km²</strong><span>30 分钟可行区</span></div>
+          <div class="stat"><strong>22 个</strong><span>可行上车站</span></div>
+          <div class="stat"><strong>50 个</strong><span>换乘站逐站核验</span></div>
+          <div class="stat"><strong>5 个</strong><span>居民组团</span></div>
+        </div>
+
+        <div class="case-main">
+          <a href="showcase/stage3-final.png" target="_blank" rel="noopener">
+            <img src="showcase/stage3-final.png" alt="深圳南山 30 分钟通勤案例最终图：可行区、5 个居民组团的一房月租参考、生活设施和地铁线路" width="1800" height="1300" loading="lazy">
+          </a>
+        </div>
+        <p class="image-note">最终综合图：绿色为优先区域，浅橙为仅大站上车备选，紫色为住宅组团；标注为一房月租参考和 15 分钟内最近设施。点击查看原图。</p>
+
+        <div class="case-grid">
+          <figure class="case-figure">
+            <a href="showcase/stage1-feasible-area.png" target="_blank" rel="noopener">
+              <img src="showcase/stage1-feasible-area.png" alt="第 1 步可行通勤区域，含地铁 1/9/13 号线、公司地点、站点和换乘大站" width="1800" height="1300" loading="lazy">
+            </a>
+            <figcaption>第 1 步：先只看可行区、站点、换乘大站和地铁线路。</figcaption>
+          </figure>
+          <figure class="case-figure">
+            <a href="showcase/stage2-residential-rent.png" target="_blank" rel="noopener">
+              <img src="showcase/stage2-residential-rent.png" alt="第 2 步可行区内 5 个居民组团与一房月租参考" width="1800" height="1300" loading="lazy">
+            </a>
+            <figcaption>第 2 步：只在可行区内找居民组团，再标注房租。</figcaption>
+          </figure>
+        </div>
+
+        <div class="case-table-wrap">
+          <table class="case-table">
+            <thead>
+              <tr>
+                <th>居民组团</th>
+                <th>整租一房参考</th>
+                <th>优先区 / 大站备选</th>
+                <th>15 分钟内最近设施（分钟）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>白石洲</td>
+                <td>¥2,500–3,000/月</td>
+                <td>100% / 0%</td>
+                <td>菜市场 2.4 · 超市 2.5 · 商场 0.7</td>
+              </tr>
+              <tr>
+                <td>科技园–深大–大冲</td>
+                <td>¥2,600–6,000/月</td>
+                <td>90.0% / 10.0%</td>
+                <td>菜市场缺 · 超市 4.5 · 商场 0.1</td>
+              </tr>
+              <tr>
+                <td>科苑–后海</td>
+                <td>¥3,200–4,800/月</td>
+                <td>77.9% / 22.1%</td>
+                <td>菜市场缺 · 超市 5.8 · 商场 4.9</td>
+              </tr>
+              <tr>
+                <td>南头–大新</td>
+                <td>¥2,200–5,100/月</td>
+                <td>96.6% / 3.4%</td>
+                <td>菜市场 11.3 · 超市 2.7 · 商场 0.4</td>
+              </tr>
+              <tr>
+                <td>世界之窗–侨城</td>
+                <td>¥2,000–4,800/月</td>
+                <td>25.5% / 74.5%</td>
+                <td>菜市场 14.7 · 超市 10.3 · 商场 3.5</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="case-note">案例数据日期 2026-12-29。路线时间使用高德缓存，租金为公开挂牌参考，不构成租房建议。公开页面只展示“公司地点”和汇总数据，不公开精确街道地址。</p>
+      </div>
+    </section>
+
     <section class="section" id="quickstart">
       <div class="wrap">
         <div class="section-head">
@@ -349,7 +448,7 @@ python scripts/offline_map.py ensure-city --city 深圳</code></pre>
   <footer class="footer">
     <div class="wrap footer-inner">
       <div>Built for DeepSeek Harness · 当前版本 1.4.0</div>
-      <div>示例图使用合成数据 · 底图 © OpenStreetMap contributors · <a href="https://github.com/CatOlin-Zhang/rental-commute-locator" target="_blank" rel="noopener">GitHub</a></div>
+      <div>封面为合成示意 · 案例区公司点标注为“公司地点” · 底图 © OpenStreetMap contributors · <a href="https://github.com/CatOlin-Zhang/rental-commute-locator" target="_blank" rel="noopener">GitHub</a></div>
     </div>
   </footer>
 
