@@ -11,6 +11,7 @@ whenToUse: >-
 user-invocable: true
 tags: [housing, rental, commute, metro, rental-search]
 homepage: https://CatOlin-Zhang.github.io/rental-commute-locator/
+license: "Personal and Developer License 1.0"
 metadata:
   version: 1.4.0
   category: housing
