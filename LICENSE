@@ -1,0 +1,140 @@
+个人与开发者许可 1.0
+Personal and Developer License 1.0
+
+Copyright (c) 2026 阿根达斯 (GitHub: CatOlin-Zhang)
+
+中文为准 / Chinese version controls
+
+本许可适用于本仓库中由作者创作的内容，除非某个文件另有说明。第三方组件（包括地图脚本、样式、数据和许可证文件）继续适用其各自的许可证。
+
+一、定义
+
+1. “作者”指本作品的版权持有人阿根达斯（GitHub：CatOlin-Zhang）。
+2. “本作品”指本仓库中的源代码、脚本、文档、地图、图片、数据、文本及其他由作者创作的内容，不包括第三方组件。
+3. “个人使用者或开发者”指以自己个人名义、为本人个人项目或独立开发项目使用本作品的自然人，且该使用不代任何组织、不为任何组织利益、也不属于任何组织的业务或项目。
+4. “组织”指任何组织、政府、团体、公司、企业、合伙企业、独资企业、非营利机构、非政府组织或其他实体，无论其为盈利或非盈利、政府或非政府；也包括以雇员、顾问、承包商或其他受托身份为代表该实体行事的人。
+5. “书面同意”指作者通过其官方 GitHub 账号 @CatOlin-Zhang 或其他由作者明确指定的联系方式作出的、事前明确的书面许可。
+
+二、对个人使用者和开发者的授权
+
+在遵守本许可的前提下，作者授予每位个人使用者或开发者一项全球范围、非独占、免费、不可转让的许可，允许其为本人个人项目或独立开发项目：
+
+1. 使用、运行和复制本作品；
+2. 修改本作品并创作衍生作品；
+3. 以源代码或其他形式分发本作品及其衍生作品。
+
+该授权仅限自然人以个人身份行使，不得代表任何组织、不得为任何组织的利益、不得作为任何组织的业务或项目的一部分使用。个人以自己名义独立开发的收费项目不当然被视为组织使用，但如该使用实际上是为组织、代表组织或用于组织的项目，则仍受第三条限制。
+
+三、对组织的限制
+
+未经作者事前书面同意，任何组织不得，也不得允许其人员：
+
+1. 使用、复制、摘录、截取本作品的任何部分；
+2. 修改、合并、翻译、制作衍生作品；
+3. 将本作品的任何部分并入、移植、复制到其自己的项目、产品、服务、内部仓库、平台或其他成果中；
+4. 分发、再许可、出售、出租本作品或其衍生作品。
+
+组织如需使用、合作、赞助或取得商业授权，必须先取得作者的书面同意。作者可以自行决定是否同意以及同意的条件。
+
+四、分发条件
+
+个人使用者或开发者分发本作品或其衍生作品时，必须：
+
+1. 随附本许可的完整副本，并保留作者版权声明；
+2. 不得删除、遮盖或更改本作品中的版权、许可、署名和其他权利声明；
+3. 不得将本作品分发给组织用于其项目，也不得通过分发帮助组织规避第三条的规定；
+4. 不得使用作者名称、昵称、头像或标识暗示作者对第三方项目、产品、服务的认可，除非另有书面同意。
+
+五、第三方组件
+
+本许可不改变第三方组件的许可证。使用者在复制、修改或分发本作品时，必须同时遵守相关第三方许可证。仓库中的 `assets/offline/licenses/`、`assets/offline/THIRD_PARTY_NOTICES.md` 或其他 NOTICE 文件中的条款继续有效。
+
+六、保留权利
+
+作者保留本许可未明确授予的一切权利。本许可不授权任何组织使用本作品，也不构成对任何组织的商业授权、赞助或背书。
+
+七、无担保
+
+本作品按“现状”提供，不附带任何明示或暗示的担保，包括但不限于适销性、特定用途适用性、不侵权、准确性、完整性和无故障。使用本作品的风险由使用者自行承担。
+
+八、责任限制
+
+在适用法律允许的最大范围内，作者不对因使用、复制、修改或无法使用本作品而产生的任何直接、间接、偶然、特殊、惩罚性或后果性损失承担责任，包括但不限于利润、数据、业务、声誉或项目延误损失。
+
+九、终止
+
+任何违反本许可的行为都会自动终止该使用者依本许可取得的权利。权利终止后，使用者必须立即停止使用本作品，并删除或销毁其持有的本作品副本及衍生作品；作者保留追究其他责任的权利。
+
+十、可分割性与完整协议
+
+本许可构成作者与使用者之间关于本作品使用的完整协议。若任何条款被认定为无效或不可执行，其余条款仍然有效；无效条款应在最小必要范围内作调整，以尽可能实现原意。本许可的标题仅用于便利，不影响条款解释。
+
+本许可不是 OSI 批准的开源许可证。它只向个人使用者与开发者授予本许可明确列出的权利，不向任何组织授予权利。
+
+---
+
+English translation for convenience. In case of conflict, the Chinese text controls.
+
+Personal and Developer License 1.0
+
+Copyright (c) 2026 阿根达斯 (GitHub: CatOlin-Zhang)
+
+This license applies to the contents of this repository created by the Author, unless a file states otherwise. Third-Party Components remain under their respective licenses.
+
+1. Definitions
+
+1. "Author" means the copyright holder, 阿根达斯 (GitHub: CatOlin-Zhang).
+2. "Work" means the source code, scripts, documentation, maps, images, data, text and other materials created by the Author and contained in this repository, excluding Third-Party Components.
+3. "Individual User or Developer" means a natural person using the Work in their own name and for their own personal or independent development purposes, not on behalf of, for the benefit of, or as part of any Organization.
+4. "Organization" means any organization, government, group, company, corporation, partnership, sole proprietorship, non-profit entity, non-governmental organization or other entity, whether for-profit or not-for-profit, governmental or non-governmental, including any person acting as an employee, consultant, contractor or other agent of such an entity.
+5. "Written Permission" means prior explicit written authorization from the Author through the Author's official GitHub account @CatOlin-Zhang or another contact designated by the Author.
+
+2. Grant to Individuals
+
+Subject to this license, the Author grants each Individual User or Developer a worldwide, non-exclusive, royalty-free, non-transferable license to use, run, copy, modify and create derivative works of the Work, and to distribute the Work and derivative works, solely for their own personal or independent development projects.
+
+This grant may be exercised only by a natural person in their individual capacity. It does not extend to any Organization or to any use on behalf of, for the benefit of, or as part of any Organization.
+
+3. Restrictions on Organizations
+
+Without prior Written Permission, no Organization may, and no Organization may permit its personnel to:
+
+1. use, copy, extract or reproduce any part of the Work;
+2. modify, merge, translate or create derivative works;
+3. incorporate, port or copy any part of the Work into its own projects, products, services, internal repositories, platforms or other deliverables;
+4. distribute, sublicense, sell or rent the Work or any derivative work.
+
+4. Distribution Conditions
+
+An Individual User or Developer who distributes the Work or a derivative work must:
+
+1. include a complete copy of this license and retain the Author's copyright notice;
+2. not remove, obscure or alter any copyright, license, attribution or other rights notice;
+3. not distribute the Work to an Organization for use in its projects or help an Organization circumvent Section 3;
+4. not use the Author's name, nickname, avatar or marks to suggest endorsement of a third-party project, product or service without written permission.
+
+5. Third-Party Components
+
+This license does not change the licenses of Third-Party Components. Users must also comply with the applicable third-party licenses when copying, modifying or distributing the Work.
+
+6. Reservation of Rights
+
+The Author reserves all rights not expressly granted. This license grants no rights to any Organization.
+
+7. No Warranty
+
+The Work is provided "as is", without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, non-infringement, accuracy, completeness or freedom from defects. Users assume all risks of use.
+
+8. Limitation of Liability
+
+To the maximum extent permitted by applicable law, the Author is not liable for any direct, indirect, incidental, special, punitive or consequential loss arising from the use, copying, modification or inability to use the Work.
+
+9. Termination
+
+Any breach of this license automatically terminates the rights granted to the breaching user. The user must immediately stop using the Work and delete or destroy all copies and derivative works in their possession.
+
+10. Severability and Entire Agreement
+
+This license is the entire agreement between the Author and the user regarding use of the Work. If any provision is held invalid or unenforceable, the remaining provisions remain in effect.
+
+This is not an OSI-approved open-source license. It grants rights only to Individual Users and Developers as expressly stated and grants no rights to any Organization.
